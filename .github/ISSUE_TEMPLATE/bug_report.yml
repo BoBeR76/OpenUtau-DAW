@@ -11,8 +11,8 @@ body:
     id: version
     attributes:
       label: OpenUtau DAW version / Версия OpenUtau DAW
-      description: Shown in the OpenUtau window title and the installer name, e.g. 2.7.4. / Видна в заголовке окна OpenUtau и в имени установщика, например 2.7.4.
-      placeholder: "2.7.4"
+      description: Shown in the OpenUtau window title and the installer name, e.g. 2.7.5. / Видна в заголовке окна OpenUtau и в имени установщика, например 2.7.5.
+      placeholder: "2.7.5"
     validations:
       required: true
   - type: input
