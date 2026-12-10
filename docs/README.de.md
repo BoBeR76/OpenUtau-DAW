@@ -32,6 +32,8 @@ OpenUtau DAW ist ein Plug-in für Cubase, das den Gesangseditor [OpenUtau](https
 - 💾 **Alles wird mit dem Cubase-Projekt gespeichert,** dazu 10 Sicherungen des Gesangs.
 - 🌍 **14 Sprachen:** русский, English, українська, 日本語, español, Deutsch, français, italiano, português, polski, čeština, Türkçe, 简体中文, 한국어.
 
+🎛 **Spureffekte** — die **fx**-Taste einer Spur öffnet ein Pedalboard: EQ, Kompressor, Hall, Low Cut, Sättigung, De-Esser, Doubler und Delay. Auch in Cubase zu hören.
+
 | | |
 |---|---|
 | ![Das Plug-in auf einer Instrumentenspur](cubase-plugin.png) | ![OpenUtau-Dialoge öffnen sich über dem Plug-in](settings-inside.png) |

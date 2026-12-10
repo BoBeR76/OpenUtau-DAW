@@ -32,6 +32,8 @@ OpenUtau DAW는 노래 편집기 [OpenUtau](https://github.com/stakira/OpenUtau)
 - 💾 **모든 것이 Cubase 프로젝트와 함께 저장되며,** 보컬 백업도 10개 남습니다.
 - 🌍 **14개 언어:** русский, English, українська, 日本語, español, Deutsch, français, italiano, português, polski, čeština, Türkçe, 简体中文, 한국어.
 
+🎛 **트랙 이펙트** — 트랙의 **fx** 버튼으로 페달보드를 엽니다: EQ, 컴프레서, 리버브, 로우컷, 새추레이터, 디에서, 더블러, 딜레이. Cubase에서도 들립니다.
+
 | | |
 |---|---|
 | ![Instrument 트랙 위의 플러그인](cubase-plugin.png) | ![OpenUtau 창은 플러그인 위에 열립니다](settings-inside.png) |

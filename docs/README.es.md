@@ -32,6 +32,8 @@ OpenUtau DAW es un plugin para Cubase que abre el editor de canto [OpenUtau](htt
 - 💾 **Todo se guarda con el proyecto de Cubase,** además de 10 copias de seguridad de la voz.
 - 🌍 **14 idiomas:** русский, English, українська, 日本語, español, Deutsch, français, italiano, português, polski, čeština, Türkçe, 简体中文, 한국어.
 
+🎛 **Efectos de pista** — el botón **fx** de una pista abre un pedalboard: ecualizador, compresor, reverb, corte de graves, saturador, de-esser, doblador y delay. También se oyen en Cubase.
+
 | | |
 |---|---|
 | ![El plugin en una pista de instrumento](cubase-plugin.png) | ![Las ventanas de OpenUtau se abren sobre el plugin](settings-inside.png) |
