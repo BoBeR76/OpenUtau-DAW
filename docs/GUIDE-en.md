@@ -118,7 +118,7 @@ It works the same way as with VOCALOID.
 **Each "OpenUtau DAW" track in Cubase is its own voice**, all in one OpenUtau window.
 
 - A new "OpenUtau DAW" track in Cubase → a new empty track in OpenUtau.
-- **"+"** in OpenUtau → a new track **in Cubase** too.
+- **"+"** in OpenUtau → a new track **in Cubase** too — if switched on in the plug-in's ⚙ menu (off by default).
 
 ![“+” in OpenUtau creates a Cubase track](media/en/11.gif)
 
@@ -126,12 +126,12 @@ It works the same way as with VOCALOID.
 
 ![Cubase track colour follows into OpenUtau](media/en/13.gif)
 
-### ⚙ If "+" should not create a Cubase track
+### ⚙ "+" and Cubase tracks
 
 > [!TIP]
-> **Want several voices on one Cubase track?** Click **⚙** at the right end of the plug-in bar and untick **"The “+” button in OpenUtau also adds a Cubase track"**.
+> **By default "+" in OpenUtau adds a voice in OpenUtau only.** It plays on a separate output **"Track N"** of the same plug-in (enable it in **F11**) — handy if you don't want extra tracks in the project or mix voices through the outputs.
 >
-> Then "+" adds the voice only in OpenUtau, and it plays on the plug-in's own **"Track N"** output (enable it in **F11**). Handy if you don't want extra tracks in the project or mix voices through the outputs.
+> **To make "+" create a Cubase track too,** click **⚙** at the right end of the plug-in bar and tick **"The “+” button in OpenUtau also adds a Cubase track"**.
 
 ![Plug-in ⚙ menu](media/en/gear-menu.png)
 

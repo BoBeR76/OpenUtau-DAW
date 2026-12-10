@@ -28,9 +28,13 @@ OpenUtau DAW ist ein Plug-in für Cubase, das den Gesangseditor [OpenUtau](https
 - ⏱ **Tempo und Taktart aus Cubase.** OpenUtau passt sich dem Projekt selbst an. Für Tempowechsel im Lied gibt es die ARA-Erweiterung **OpenUtau DAW Bridge**.
 - ▶ **Gemeinsamer Transport.** Abspielen, Stopp und „zum Anfang“ in OpenUtau steuern Cubase.
 - 🎹 **Noten in beide Richtungen.** Einen MIDI-Part aus Cubase in OpenUtau ziehen und einen Part aus OpenUtau auf eine Cubase-Spur. Auf einem MIDI-Keyboard gespielte Noten leuchten in OpenUtau auf.
-- 👥 **Mehrere Stimmen.** Jede „OpenUtau DAW“-Spur ist eine eigene Stimme; „+“ in OpenUtau legt auch eine Cubase-Spur an. 8 separate Ausgänge.
+- 👥 **Mehrere Stimmen.** Jede „OpenUtau DAW“-Spur ist eine eigene Stimme; „+“ in OpenUtau legt auch eine Cubase-Spur an – wenn im ⚙-Menü des Plug-ins eingeschaltet (standardmäßig aus). 8 separate Ausgänge.
 - 💾 **Alles wird mit dem Cubase-Projekt gespeichert,** dazu 10 Sicherungen des Gesangs.
 - 🌍 **14 Sprachen:** русский, English, українська, 日本語, español, Deutsch, français, italiano, português, polski, čeština, Türkçe, 简体中文, 한국어.
+
+🎛 **Spureffekte** — die **fx**-Taste einer Spur öffnet ein Pedalboard: EQ, Kompressor, Hall, Low Cut, Sättigung, De-Esser, Doubler und Delay. Auch in Cubase zu hören.
+
+![Spureffekte: ein Pedalboard mit 8 Effekten](pedalboard.png)
 
 | | |
 |---|---|

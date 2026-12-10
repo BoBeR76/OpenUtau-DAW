@@ -101,7 +101,7 @@ Köprü VOCALOID'dekiyle aynı şekilde çalışır.
 **Cubase'deki her “OpenUtau DAW” parçası ayrı bir sestir**, hepsi tek bir OpenUtau penceresinde.
 
 - Cubase'de yeni “OpenUtau DAW” parçası → OpenUtau'da yeni boş parça.
-- OpenUtau'da **“+”** → **Cubase'de de** yeni parça.
+- OpenUtau'da **“+”** → **Cubase'de de** yeni parça — eklentinin ⚙ menüsünde açıksa (varsayılan olarak kapalı).
 
 ![OpenUtau'daki “+” Cubase'de parça oluşturur](media/en/11.gif)
 
@@ -109,12 +109,12 @@ Köprü VOCALOID'dekiyle aynı şekilde çalışır.
 
 ![Cubase parçasının rengi OpenUtau'ya geçer](media/en/13.gif)
 
-### ⚙ “+” Cubase'de parça oluşturmasın istiyorsanız
+### ⚙ “+” ve Cubase parçaları
 
 > [!TIP]
-> **Tek bir Cubase parçasında birden fazla ses mi gerekiyor?** Eklenti çubuğunun sağındaki **⚙** simgesine tıklayın ve **“OpenUtau'daki “+” düğmesi Cubase'e de parça ekler”** işaretini kaldırın.
+> **Varsayılan olarak OpenUtau'daki “+” sesi yalnızca OpenUtau'ya ekler.** Bu ses aynı eklentinin ayrı **“Track N”** çıkışında çalar (**F11**'de açın) — projede fazla parça istemiyorsanız ya da sesleri çıkışlar üzerinden karıştırıyorsanız kullanışlıdır.
 >
-> Bu durumda “+” sesi yalnızca OpenUtau'ya ekler ve ses aynı eklentinin **“Track N”** çıkışında çalar (**F11**'de etkinleştirin).
+> **“+” Cubase'de de parça oluştursun istiyorsanız,** eklenti çubuğunun sağındaki **⚙** düğmesine tıklayın ve **“OpenUtau'daki “+” düğmesi Cubase'e de parça ekler”** seçeneğini işaretleyin.
 
 ![Eklentinin ⚙ menüsü](media/en/gear-menu.png)
 

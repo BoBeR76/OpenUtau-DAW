@@ -28,9 +28,13 @@ OpenUtau DAW is a plug-in for Cubase that opens the [OpenUtau](https://github.co
 - ⏱ **Tempo and time signature from Cubase.** OpenUtau follows the project by itself. For tempo changes during a song there is the **OpenUtau DAW Bridge** ARA extension.
 - ▶ **Shared transport.** Play, Stop and "go to start" in OpenUtau control Cubase.
 - 🎹 **Notes both ways.** Drag a MIDI part from Cubase into OpenUtau, and a part from OpenUtau onto a Cubase track. Notes played on a MIDI keyboard light up in OpenUtau.
-- 👥 **Several voices.** Each "OpenUtau DAW" track is its own voice; "+" in OpenUtau adds a track in Cubase too. 8 separate outputs.
+- 👥 **Several voices.** Each "OpenUtau DAW" track is its own voice; "+" in OpenUtau adds a track in Cubase too — if switched on in the plug-in's ⚙ menu (off by default). 8 separate outputs.
 - 💾 **Everything is saved with the Cubase project,** plus 10 vocal backups.
 - 🌍 **14 languages:** русский, English, українська, 日本語, español, Deutsch, français, italiano, português, polski, čeština, Türkçe, 简体中文, 한국어.
+
+🎛 **Track effects** — the **fx** button on a track opens a pedalboard: EQ, compressor, reverb, low cut, saturator, de-esser, doubler and delay. Cubase hears them too.
+
+![Track effects: a pedalboard of 8 effects](docs/pedalboard.png)
 
 | | |
 |---|---|

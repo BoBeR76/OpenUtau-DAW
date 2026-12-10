@@ -101,7 +101,7 @@ OpenUtau DAW 把歌声合成编辑器 OpenUtau 直接嵌入 Cubase 的插件窗�
 **Cubase 中的每条 “OpenUtau DAW” 音轨都是一个独立的声部**，它们都在同一个 OpenUtau 窗口中。
 
 - 在 Cubase 中新建 “OpenUtau DAW” 音轨 → OpenUtau 中出现一条新的空音轨。
-- 在 OpenUtau 中点击 **“+”** → **Cubase 中也会**新建音轨。
+- 在 OpenUtau 中点击 **“+”** → **Cubase 中也会**新建音轨（需在插件的 ⚙ 菜单中开启，默认关闭）。
 
 ![OpenUtau 中的“+”在 Cubase 中创建音轨](media/en/11.gif)
 
@@ -109,12 +109,12 @@ OpenUtau DAW 把歌声合成编辑器 OpenUtau 直接嵌入 Cubase 的插件窗�
 
 ![Cubase 音轨的颜色同步到 OpenUtau](media/en/13.gif)
 
-### ⚙ 如果不希望“+”在 Cubase 中创建音轨
+### ⚙“+”与 Cubase 音轨
 
 > [!TIP]
-> **需要在一条 Cubase 音轨上放多个声部？** 点击插件栏右侧的 **⚙**，取消勾选 **“OpenUtau 中的“+”按钮也会在 Cubase 中添加音轨”**。
+> **默认情况下，OpenUtau 中的“+”只在 OpenUtau 中添加声部。** 它在同一插件的独立输出 **“Track N”** 上发声（在 **F11** 中启用）——适合不想让工程里的音轨越来越多、或通过输出分别混音的情况。
 >
-> 这样“+”只在 OpenUtau 中添加声部，它会从同一插件的 **“Track N”** 输出发声（在 **F11** 中启用）。
+> **如果希望“+”同时在 Cubase 中创建音轨，** 请点击插件栏右侧的 **⚙**，勾选 **“OpenUtau 中的“+”按钮也会在 Cubase 中添加音轨”**。
 
 ![插件的 ⚙ 菜单](media/en/gear-menu.png)
 

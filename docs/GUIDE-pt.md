@@ -101,7 +101,7 @@ Funciona da mesma forma que no VOCALOID.
 **Cada faixa “OpenUtau DAW” do Cubase é uma voz própria**, todas na mesma janela do OpenUtau.
 
 - Nova faixa “OpenUtau DAW” no Cubase → nova faixa vazia no OpenUtau.
-- **“+”** no OpenUtau → nova faixa **também no Cubase**.
+- **“+”** no OpenUtau → nova faixa **também no Cubase** — se ativado no menu ⚙ do plug-in (desativado por padrão).
 
 ![“+” no OpenUtau cria uma faixa no Cubase](media/en/11.gif)
 
@@ -109,12 +109,12 @@ Funciona da mesma forma que no VOCALOID.
 
 ![A cor da faixa do Cubase passa para o OpenUtau](media/en/13.gif)
 
-### ⚙ Se o “+” não deve criar faixa no Cubase
+### ⚙ O “+” e as faixas do Cubase
 
 > [!TIP]
-> **Precisa de várias vozes numa só faixa do Cubase?** Clique em **⚙** à direita da barra do plugin e desmarque **“O botão “+” do OpenUtau também adiciona uma faixa no Cubase”**.
+> **Por padrão, o “+” no OpenUtau adiciona uma voz só no OpenUtau.** Ela toca numa saída separada **“Track N”** do mesmo plug-in (ative-a em **F11**) — útil se você não quer encher o projeto de faixas ou mixa as vozes pelas saídas.
 >
-> Aí o “+” adiciona a voz só no OpenUtau, e ela toca na saída **“Track N”** do mesmo plugin (ative-a em **F11**).
+> **Para o “+” criar também uma faixa no Cubase,** clique em **⚙** à direita da barra do plug-in e marque **“O botão “+” do OpenUtau também adiciona uma faixa no Cubase”**.
 
 ![Menu ⚙ do plugin](media/en/gear-menu.png)
 

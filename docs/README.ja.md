@@ -28,9 +28,13 @@ OpenUtau DAW は、歌声エディター [OpenUtau](https://github.com/stakira/O
 - ⏱ **テンポと拍子は Cubase から。** OpenUtau が自動でプロジェクトに合わせます。曲の途中のテンポ変更には ARA 拡張 **OpenUtau DAW Bridge** があります。
 - ▶ **共通のトランスポート。** OpenUtau の再生・停止・先頭へ戻るで Cubase を操作できます。
 - 🎹 **ノートを双方向に。** Cubase の MIDI パートを OpenUtau へ、OpenUtau のパートを Cubase のトラックへドラッグできます。MIDI キーボードで弾いた音は OpenUtau の鍵盤で光ります。
-- 👥 **複数の声。** 「OpenUtau DAW」トラックごとに別の声。OpenUtau の「+」で Cubase にもトラックが追加されます。個別出力は 8 つ。
+- 👥 **複数の声。** 「OpenUtau DAW」トラックごとに別の声。OpenUtau の「+」で Cubase にもトラックが追加されます（プラグインの ⚙ メニューでオンにした場合。既定ではオフ）。個別出力は 8 つ。
 - 💾 **すべて Cubase のプロジェクトと一緒に保存**され、ボーカルのバックアップも 10 個残ります。
 - 🌍 **14 言語:** русский, English, українська, 日本語, español, Deutsch, français, italiano, português, polski, čeština, Türkçe, 简体中文, 한국어.
+
+🎛 **トラックエフェクト** — トラックの **fx** ボタンでペダルボードが開きます：EQ、コンプレッサー、リバーブ、ローカット、サチュレーター、ディエッサー、ダブラー、ディレイ。Cubase でも聞こえます。
+
+![トラックエフェクト：8 つのエフェクトのペダルボード](pedalboard.png)
 
 | | |
 |---|---|

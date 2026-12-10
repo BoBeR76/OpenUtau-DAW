@@ -101,7 +101,7 @@ Die Brücke funktioniert genauso wie bei VOCALOID.
 **Jede „OpenUtau DAW“-Spur in Cubase ist eine eigene Stimme**, alle in einem OpenUtau-Fenster.
 
 - Neue „OpenUtau DAW“-Spur in Cubase → neue leere Spur in OpenUtau.
-- **„+“** in OpenUtau → neue Spur **auch in Cubase**.
+- **„+“** in OpenUtau → neue Spur **auch in Cubase** – wenn im ⚙-Menü des Plug-ins eingeschaltet (standardmäßig aus).
 
 ![„+“ in OpenUtau legt eine Cubase-Spur an](media/en/11.gif)
 
@@ -109,12 +109,12 @@ Die Brücke funktioniert genauso wie bei VOCALOID.
 
 ![Die Farbe der Cubase-Spur erscheint in OpenUtau](media/en/13.gif)
 
-### ⚙ Wenn „+“ keine Cubase-Spur anlegen soll
+### ⚙ „+“ und Cubase-Spuren
 
 > [!TIP]
-> **Mehrere Stimmen auf einer Cubase-Spur?** Klicken Sie rechts in der Plug-in-Leiste auf **⚙** und entfernen Sie das Häkchen bei **„Die Schaltfläche „+“ in OpenUtau legt auch eine Cubase-Spur an“**.
+> **Standardmäßig fügt „+“ in OpenUtau eine Stimme nur in OpenUtau hinzu.** Sie klingt auf einem eigenen Ausgang **„Track N“** desselben Plug-ins (in **F11** aktivieren) – praktisch, wenn das Projekt nicht voller Spuren werden soll oder Sie die Stimmen über Ausgänge mischen.
 >
-> Dann fügt „+“ die Stimme nur in OpenUtau hinzu, und sie erklingt am eigenen Ausgang **„Track N“** dieses Plug-ins (in **F11** aktivieren).
+> **Damit „+“ auch eine Cubase-Spur anlegt,** klicken Sie rechts in der Plug-in-Leiste auf **⚙** und setzen Sie den Haken bei **„Die Schaltfläche „+“ in OpenUtau legt auch eine Cubase-Spur an“**.
 
 ![Plug-in-Menü ⚙](media/en/gear-menu.png)
 

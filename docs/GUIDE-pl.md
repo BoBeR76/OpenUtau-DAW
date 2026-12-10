@@ -101,7 +101,7 @@ Most działa tak samo jak w VOCALOID.
 **Każda ścieżka „OpenUtau DAW” w Cubase to osobny głos**, wszystkie w jednym oknie OpenUtau.
 
 - Nowa ścieżka „OpenUtau DAW” w Cubase → nowa pusta ścieżka w OpenUtau.
-- **„+”** w OpenUtau → nowa ścieżka **także w Cubase**.
+- **„+”** w OpenUtau → nowa ścieżka **także w Cubase** — jeśli włączono to w menu ⚙ wtyczki (domyślnie wyłączone).
 
 ![„+” w OpenUtau tworzy ścieżkę w Cubase](media/en/11.gif)
 
@@ -109,12 +109,12 @@ Most działa tak samo jak w VOCALOID.
 
 ![Kolor ścieżki Cubase przechodzi do OpenUtau](media/en/13.gif)
 
-### ⚙ Jeśli „+” nie ma tworzyć ścieżki w Cubase
+### ⚙ „+” a ścieżki Cubase
 
 > [!TIP]
-> **Potrzebujesz kilku głosów na jednej ścieżce Cubase?** Kliknij **⚙** po prawej stronie paska wtyczki i odznacz **„Przycisk „+” w OpenUtau dodaje też ścieżkę w Cubase”**.
+> **Domyślnie „+” w OpenUtau dodaje głos tylko w OpenUtau.** Gra on na osobnym wyjściu **„Track N”** tej samej wtyczki (włącz je w **F11**) — wygodne, jeśli nie chcesz mnożyć ścieżek w projekcie albo miksujesz głosy przez wyjścia.
 >
-> Wtedy „+” dodaje głos tylko w OpenUtau, a brzmi on na osobnym wyjściu **„Track N”** tej samej wtyczki (włącz je w **F11**).
+> **Aby „+” tworzył też ścieżkę w Cubase,** kliknij **⚙** po prawej stronie paska wtyczki i zaznacz **„Przycisk „+” w OpenUtau dodaje też ścieżkę w Cubase”**.
 
 ![Menu ⚙ wtyczki](media/en/gear-menu.png)
 

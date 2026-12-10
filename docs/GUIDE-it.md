@@ -101,7 +101,7 @@ Il ponte funziona come con VOCALOID.
 **Ogni traccia «OpenUtau DAW» in Cubase è una voce a sé**, tutte nella stessa finestra di OpenUtau.
 
 - Nuova traccia «OpenUtau DAW» in Cubase → nuova traccia vuota in OpenUtau.
-- **«+»** in OpenUtau → nuova traccia **anche in Cubase**.
+- **«+»** in OpenUtau → nuova traccia **anche in Cubase** — se attivato nel menu ⚙ del plug-in (disattivato per impostazione predefinita).
 
 ![«+» in OpenUtau crea una traccia in Cubase](media/en/11.gif)
 
@@ -109,12 +109,12 @@ Il ponte funziona come con VOCALOID.
 
 ![Il colore della traccia di Cubase passa in OpenUtau](media/en/13.gif)
 
-### ⚙ Se «+» non deve creare una traccia in Cubase
+### ⚙ «+» e le tracce di Cubase
 
 > [!TIP]
-> **Ti servono più voci su una sola traccia di Cubase?** Clicca **⚙** a destra della barra del plugin e togli la spunta da **«Il pulsante «+» di OpenUtau aggiunge anche una traccia in Cubase»**.
+> **Per impostazione predefinita, «+» in OpenUtau aggiunge una voce solo in OpenUtau.** Suona su un'uscita separata **«Track N»** dello stesso plug-in (attivala con **F11**): comodo se non vuoi riempire il progetto di tracce o mixi le voci tramite le uscite.
 >
-> Così «+» aggiunge la voce solo in OpenUtau, e questa suona sull'uscita **«Track N»** dello stesso plugin (attivala in **F11**).
+> **Perché «+» crei anche una traccia in Cubase,** fai clic su **⚙** a destra della barra del plug-in e spunta **«Il pulsante «+» di OpenUtau aggiunge anche una traccia in Cubase»**.
 
 ![Menu ⚙ del plugin](media/en/gear-menu.png)
 

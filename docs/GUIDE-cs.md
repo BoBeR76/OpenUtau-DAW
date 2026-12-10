@@ -101,7 +101,7 @@ Most funguje stejně jako u VOCALOIDu.
 **Každá stopa „OpenUtau DAW“ v Cubase je samostatný hlas**, všechny v jednom okně OpenUtau.
 
 - Nová stopa „OpenUtau DAW“ v Cubase → nová prázdná stopa v OpenUtau.
-- **„+“** v OpenUtau → nová stopa **i v Cubase**.
+- **„+“** v OpenUtau → nová stopa **i v Cubase** — pokud je to zapnuté v nabídce ⚙ pluginu (ve výchozím stavu vypnuto).
 
 ![„+“ v OpenUtau vytvoří stopu v Cubase](media/en/11.gif)
 
@@ -109,12 +109,12 @@ Most funguje stejně jako u VOCALOIDu.
 
 ![Barva stopy Cubase přejde do OpenUtau](media/en/13.gif)
 
-### ⚙ Pokud „+“ nemá vytvářet stopu v Cubase
+### ⚙ „+“ a stopy v Cubase
 
 > [!TIP]
-> **Potřebujete více hlasů na jedné stopě Cubase?** Klikněte na **⚙** vpravo na liště pluginu a zrušte zaškrtnutí **„Tlačítko „+“ v OpenUtau přidá stopu i v Cubase“**.
+> **Ve výchozím stavu „+“ v OpenUtau přidá hlas jen v OpenUtau.** Zní na samostatném výstupu **„Track N“** téhož pluginu (zapněte ho v **F11**) — hodí se, když nechcete v projektu zbytečné stopy nebo mícháte hlasy přes výstupy.
 >
-> Pak „+“ přidá hlas jen v OpenUtau a ten zní na samostatném výstupu **„Track N“** téhož pluginu (zapněte ho v **F11**).
+> **Aby „+“ vytvářel i stopu v Cubase,** klikněte na **⚙** vpravo na liště pluginu a zaškrtněte **„Tlačítko „+“ v OpenUtau přidá stopu i v Cubase“**.
 
 ![Nabídka ⚙ pluginu](media/en/gear-menu.png)
 

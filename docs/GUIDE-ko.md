@@ -101,7 +101,7 @@ VOCALOID와 같은 방식으로 동작합니다.
 **Cubase의 “OpenUtau DAW” 트랙 하나하나가 별도의 목소리**이며, 모두 하나의 OpenUtau 창에 있습니다.
 
 - Cubase에 새 “OpenUtau DAW” 트랙 → OpenUtau에 새 빈 트랙.
-- OpenUtau의 **“+”** → **Cubase에도** 새 트랙.
+- OpenUtau의 **“+”** → **Cubase에도** 새 트랙(플러그인의 ⚙ 메뉴에서 켠 경우, 기본값은 꺼짐).
 
 ![OpenUtau의 “+”가 Cubase에 트랙을 만듦](media/en/11.gif)
 
@@ -109,12 +109,12 @@ VOCALOID와 같은 방식으로 동작합니다.
 
 ![Cubase 트랙 색이 OpenUtau에 반영됨](media/en/13.gif)
 
-### ⚙ “+”로 Cubase 트랙을 만들지 않으려면
+### ⚙ “+”와 Cubase 트랙
 
 > [!TIP]
-> **Cubase 트랙 하나에 여러 목소리가 필요하신가요?** 플러그인 바 오른쪽의 **⚙**를 누르고 **“OpenUtau의 “+” 버튼으로 Cubase에도 트랙 추가”** 체크를 해제하세요.
+> **기본적으로 OpenUtau의 “+”는 OpenUtau 안에만 목소리를 추가합니다.** 이 목소리는 같은 플러그인의 별도 출력 **“Track N”**에서 재생됩니다(**F11**에서 켜기). 프로젝트에 트랙을 늘리고 싶지 않거나 출력별로 믹스할 때 편리합니다.
 >
-> 그러면 “+”는 OpenUtau에만 목소리를 추가하고, 그 목소리는 같은 플러그인의 **“Track N”** 출력으로 나옵니다(**F11**에서 활성화).
+> **“+”로 Cubase에도 트랙을 만들려면** 플러그인 바 오른쪽의 **⚙**를 클릭하고 **“OpenUtau의 “+” 버튼으로 Cubase에도 트랙 추가”**에 체크하세요.
 
 ![플러그인 ⚙ 메뉴](media/en/gear-menu.png)
 

@@ -101,7 +101,7 @@ Funciona igual que con VOCALOID.
 **Cada pista «OpenUtau DAW» de Cubase es una voz propia**, todas en una misma ventana de OpenUtau.
 
 - Pista nueva «OpenUtau DAW» en Cubase → pista vacía nueva en OpenUtau.
-- **«+»** en OpenUtau → pista nueva **también en Cubase**.
+- **«+»** en OpenUtau → pista nueva **también en Cubase** — si se activa en el menú ⚙ del plugin (desactivado por defecto).
 
 ![«+» en OpenUtau crea una pista en Cubase](media/en/11.gif)
 
@@ -109,12 +109,12 @@ Funciona igual que con VOCALOID.
 
 ![El color de la pista de Cubase pasa a OpenUtau](media/en/13.gif)
 
-### ⚙ Si «+» no debe crear una pista en Cubase
+### ⚙ «+» y las pistas de Cubase
 
 > [!TIP]
-> **¿Necesita varias voces en una sola pista de Cubase?** Pulse **⚙** a la derecha de la barra del plugin y desmarque **«El botón «+» de OpenUtau también añade una pista en Cubase»**.
+> **Por defecto, «+» en OpenUtau añade una voz solo en OpenUtau.** Suena en una salida aparte **«Track N»** del mismo plugin (actívala con **F11**): útil si no quieres llenar el proyecto de pistas o mezclas las voces por salidas.
 >
-> Entonces «+» añade la voz solo en OpenUtau, y esta suena por la salida **«Track N»** del mismo plugin (actívela en **F11**).
+> **Para que «+» cree también una pista en Cubase,** pulsa **⚙** a la derecha de la barra del plugin y marca **«El botón «+» de OpenUtau también añade una pista en Cubase»**.
 
 ![Menú ⚙ del plugin](media/en/gear-menu.png)
 
