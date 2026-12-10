@@ -29,10 +29,9 @@ O OpenUtau DAW é um plugin para o Cubase que abre o editor de canto [OpenUtau](
 - ▶ **Transporte compartilhado.** Reproduzir, Parar e “ir para o início” no OpenUtau controlam o Cubase.
 - 🎹 **Notas nos dois sentidos.** Arraste uma parte MIDI do Cubase para o OpenUtau e uma parte do OpenUtau para uma faixa do Cubase. Notas tocadas num teclado MIDI acendem no OpenUtau.
 - 👥 **Várias vozes.** Cada faixa “OpenUtau DAW” é uma voz própria; o “+” no OpenUtau também adiciona uma faixa no Cubase — se ativado no menu ⚙ do plug-in (desativado por padrão). 8 saídas separadas.
+- 🎛 **Efeitos de faixa** — o botão **fx** de uma faixa abre uma pedaleira: equalizador, compressor, reverb, corte de graves, saturador, de-esser, dobrador e delay. Também se ouvem no Cubase.
 - 💾 **Tudo é salvo com o projeto do Cubase,** além de 10 backups da voz.
 - 🌍 **14 idiomas:** русский, English, українська, 日本語, español, Deutsch, français, italiano, português, polski, čeština, Türkçe, 简体中文, 한국어.
-
-🎛 **Efeitos de faixa** — o botão **fx** de uma faixa abre uma pedaleira: equalizador, compressor, reverb, corte de graves, saturador, de-esser, dobrador e delay. Também se ouvem no Cubase.
 
 | | |
 |---|---|

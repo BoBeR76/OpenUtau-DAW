@@ -29,10 +29,9 @@ OpenUtau DAW to wtyczka do Cubase, która otwiera edytor śpiewu [OpenUtau](http
 - ▶ **Wspólny transport.** Odtwarzaj, Stop i „na początek” w OpenUtau sterują Cubase.
 - 🎹 **Nuty w obie strony.** Przeciągnij partię MIDI z Cubase do OpenUtau, a partię z OpenUtau na ścieżkę Cubase. Nuty grane na klawiaturze MIDI podświetlają się w OpenUtau.
 - 👥 **Kilka głosów.** Każda ścieżka „OpenUtau DAW” to osobny głos; „+” w OpenUtau dodaje ścieżkę także w Cubase — jeśli włączono to w menu ⚙ wtyczki (domyślnie wyłączone). 8 osobnych wyjść.
+- 🎛 **Efekty ścieżki** — przycisk **fx** przy ścieżce otwiera pedalboard: korektor, kompresor, pogłos, wycięcie basu, saturator, de-esser, dubler i delay. Słychać je też w Cubase.
 - 💾 **Wszystko zapisuje się z projektem Cubase,** plus 10 kopii zapasowych wokalu.
 - 🌍 **14 języków:** русский, English, українська, 日本語, español, Deutsch, français, italiano, português, polski, čeština, Türkçe, 简体中文, 한국어.
-
-🎛 **Efekty ścieżki** — przycisk **fx** przy ścieżce otwiera pedalboard: korektor, kompresor, pogłos, wycięcie basu, saturator, de-esser, dubler i delay. Słychać je też w Cubase.
 
 | | |
 |---|---|

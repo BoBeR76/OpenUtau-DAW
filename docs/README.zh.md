@@ -29,10 +29,9 @@ OpenUtau DAW 是一款 Cubase 插件，可在插件窗口中直接打开歌声�
 - ▶ **共享走带。** OpenUtau 中的播放、停止和“回到开头”会控制 Cubase。
 - 🎹 **音符双向传递。** 可把 Cubase 的 MIDI 片段拖进 OpenUtau，也可把 OpenUtau 的片段拖到 Cubase 音轨上。在 MIDI 键盘上弹奏的音符会在 OpenUtau 中亮起。
 - 👥 **多个声部。** 每条 “OpenUtau DAW” 音轨都是独立的声部；OpenUtau 中的“+”也会在 Cubase 中添加音轨（需在插件的 ⚙ 菜单中开启，默认关闭）。共有 8 个独立输出。
+- 🎛 **音轨效果** — 点击音轨上的 **fx** 按钮打开效果器踏板板：均衡器、压缩器、混响、低切、饱和器、去齿音、加倍器和延迟。在 Cubase 中同样能听到。
 - 💾 **一切都随 Cubase 工程保存，** 另有 10 份人声备份。
 - 🌍 **14 种语言：** русский, English, українська, 日本語, español, Deutsch, français, italiano, português, polski, čeština, Türkçe, 简体中文, 한국어.
-
-🎛 **音轨效果** — 点击音轨上的 **fx** 按钮打开效果器踏板板：均衡器、压缩器、混响、低切、饱和器、去齿音、加倍器和延迟。在 Cubase 中同样能听到。
 
 | | |
 |---|---|

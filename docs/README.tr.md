@@ -29,10 +29,9 @@ OpenUtau DAW, şarkı düzenleyicisi [OpenUtau](https://github.com/stakira/OpenU
 - ▶ **Ortak aktarım.** OpenUtau'daki Çal, Durdur ve “başa dön” Cubase'i kontrol eder.
 - 🎹 **Notalar iki yönde.** Bir MIDI parçasını Cubase'den OpenUtau'ya, bir bölümü de OpenUtau'dan bir Cubase parçasına sürükleyin. MIDI klavyede çalınan notalar OpenUtau'da yanar.
 - 👥 **Birden fazla ses.** Her “OpenUtau DAW” parçası ayrı bir sestir; OpenUtau'daki “+” Cubase'e de parça ekler — eklentinin ⚙ menüsünde açıksa (varsayılan olarak kapalı). 8 ayrı çıkış.
+- 🎛 **Parça efektleri** — parçanın **fx** düğmesi bir pedalboard açar: EQ, kompresör, reverb, bas kesme, satüratör, de-esser, doubler ve delay. Cubase'de de duyulur.
 - 💾 **Her şey Cubase projesiyle kaydedilir,** ayrıca vokalin 10 yedeği tutulur.
 - 🌍 **14 dil:** русский, English, українська, 日本語, español, Deutsch, français, italiano, português, polski, čeština, Türkçe, 简体中文, 한국어.
-
-🎛 **Parça efektleri** — parçanın **fx** düğmesi bir pedalboard açar: EQ, kompresör, reverb, bas kesme, satüratör, de-esser, doubler ve delay. Cubase'de de duyulur.
 
 | | |
 |---|---|

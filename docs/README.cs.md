@@ -29,10 +29,9 @@ OpenUtau DAW je plugin pro Cubase, který otevírá editor zpěvu [OpenUtau](htt
 - ▶ **Společný transport.** Přehrát, Stop a „na začátek“ v OpenUtau ovládají Cubase.
 - 🎹 **Noty oběma směry.** Přetáhněte MIDI part z Cubase do OpenUtau a part z OpenUtau na stopu Cubase. Noty zahrané na MIDI klávesnici se rozsvítí v OpenUtau.
 - 👥 **Více hlasů.** Každá stopa „OpenUtau DAW“ je samostatný hlas; „+“ v OpenUtau přidá stopu i v Cubase — pokud je to zapnuté v nabídce ⚙ pluginu (ve výchozím stavu vypnuto). 8 samostatných výstupů.
+- 🎛 **Efekty stopy** — tlačítko **fx** u stopy otevře pedalboard: ekvalizér, kompresor, dozvuk, ořez basů, saturátor, de-esser, zdvojovač a delay. Slyšet je i v Cubase.
 - 💾 **Vše se ukládá s projektem Cubase,** navíc 10 záloh zpěvu.
 - 🌍 **14 jazyků:** русский, English, українська, 日本語, español, Deutsch, français, italiano, português, polski, čeština, Türkçe, 简体中文, 한국어.
-
-🎛 **Efekty stopy** — tlačítko **fx** u stopy otevře pedalboard: ekvalizér, kompresor, dozvuk, ořez basů, saturátor, de-esser, zdvojovač a delay. Slyšet je i v Cubase.
 
 | | |
 |---|---|
