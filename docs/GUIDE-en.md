@@ -20,6 +20,7 @@ OpenUtau DAW puts the OpenUtau singing editor right inside a Cubase plug-in wind
 - [Several voices](#several-voices)
 - [Saving and backups](#saving-and-backups)
 - [Nice little things](#nice-little-things)
+- [Track effects](#track-effects)
 - [Not possible yet](#not-possible-yet)
 - [FAQ](#faq)
 
@@ -148,6 +149,15 @@ It works the same way as with VOCALOID.
 - ⏳ **Export waits for rendering.** If OpenUtau is still rendering, Audio Mixdown waits.
 - ⚡ **No extra windows.** Inside Cubase OpenUtau skips its start page and opens the project's vocal directly.
 - 🌍 **14 languages**, and the plug-in bar speaks the same language as OpenUtau.
+
+## Track effects
+
+- The effects are pedals on a board: LOW CUT (removes rumble), EQ, COMPRESSOR, SATURATOR (warmth), DE-ESSER (harsh "s" and "sh"), DOUBLER (two takes, a wider voice), DELAY (echo in the song's tempo), REVERB.
+- Switch a pedal with its footswitch — the LED lights up. POWER at the top switches the whole board.
+- IN / OUT — level before and after the effects, red means clipping. GAIN RED. and GR — how much the compressor and the de-esser are turning the voice down right now.
+- Library at the bottom: ready-made racks "Soft vocal", "Bright pop", "Rap", "Backing vocals", and your own ("Save...").
+- The sound always goes: Low Cut → EQ → Compressor → Saturator → De-esser → Doubler → Delay → Reverb. The cables on the board are just for looks.
+- Inside Cubase, OpenUtau uses its own grey "Cubase" theme. Pick another in Tools → Preferences.
 
 ## Not possible yet
 

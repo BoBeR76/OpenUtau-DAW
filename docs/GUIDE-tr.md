@@ -133,6 +133,15 @@ Köprü VOCALOID'dekiyle aynı şekilde çalışır.
 - ⚡ **Gereksiz pencere yok.** Cubase içinde OpenUtau başlangıç sayfasını atlar ve doğrudan projenin vokalini açar.
 - 🌍 **14 dil**, ve eklenti çubuğu OpenUtau ile aynı dili konuşur.
 
+## Parça efektleri
+
+- Efektler bir pedal tahtasındaki pedallardır: LOW CUT (uğultuyu keser), EQ, COMPRESSOR, SATURATOR (sıcaklık), DE-ESSER (sert “s” ve “ş”), DOUBLER (iki kayıt, daha geniş ses), DELAY (şarkının temposunda yankı), REVERB.
+- Pedal kendi ayak düğmesiyle açılır — LED yanar. Üstteki POWER tüm tahtayı açar.
+- IN / OUT — efektlerden önceki ve sonraki seviye, kırmızı = aşırı yükleme. GAIN RED. ve GR — kompresör ve de-esser’ın sesi şu an ne kadar kıstığı.
+- Alttaki Kütüphane: hazır ayarlar “Soft vocal”, “Bright pop”, “Rap”, “Backing vocals” ve kendi ayarlarınız (“Kaydet...”).
+- Ses her zaman şu sırayla gider: Low Cut → EQ → Compressor → Saturator → De-esser → Doubler → Delay → Reverb. Tahtadaki kablolar yalnızca görünüş içindir.
+- Cubase içinde OpenUtau kendi gri “Cubase” temasını kullanır. Başkasını seçmek için: Araçlar → Tercihler.
+
 ## Henüz mümkün olmayanlar
 
 - **Notaları Cubase'in kendi düzenleyicisinde yazmak** (VOCALOID'deki gibi) ve canlı çift yönlü nota eşitlemesi. Bu, ARA 3'ü bekliyor — Celemony yayımlar yayımlamaz yapılacak.

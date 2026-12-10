@@ -133,6 +133,15 @@ VOCALOID と同じ仕組みです。
 - ⚡ **余計なウィンドウなし。** Cubase 内では OpenUtau はスタートページを出さず、すぐにプロジェクトのボーカルを開きます。
 - 🌍 **14 言語**に対応し、プラグインバーも OpenUtau と同じ言語になります。
 
+## トラックエフェクト
+
+- エフェクトはボード上のペダルです: LOW CUT（低いノイズを除去）、EQ、COMPRESSOR、SATURATOR（暖かさ）、DE-ESSER（きつい「s」「sh」）、DOUBLER（2 テイク、声が広がる）、DELAY（曲のテンポのエコー）、REVERB。
+- ペダルはフットスイッチでオンにします — LED が点きます。上の POWER でボード全体をオン/オフします。
+- IN / OUT — エフェクトの前と後のレベル。赤はクリップ。GAIN RED. と GR — コンプレッサーとディエッサーが今どれだけ声を下げているか。
+- 下のライブラリ: 用意された設定「Soft vocal」「Bright pop」「Rap」「Backing vocals」と自分の設定（「保存...」）。
+- 音は常にこの順に流れます: Low Cut → EQ → Compressor → Saturator → De-esser → Doubler → Delay → Reverb。ボードのケーブルは見た目だけです。
+- Cubase 内の OpenUtau は専用のグレーのテーマ「Cubase」を使います。変更: ツール → 設定。
+
 ## まだできないこと
 
 - **Cubase 内蔵のエディターでノートを書くこと**（VOCALOID のように）と、リアルタイムの双方向ノート同期。これは ARA 3 待ちです。Celemony が公開したら対応します。

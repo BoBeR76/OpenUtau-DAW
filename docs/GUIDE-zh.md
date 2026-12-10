@@ -133,6 +133,15 @@ OpenUtau DAW 把歌声合成编辑器 OpenUtau 直接嵌入 Cubase 的插件窗�
 - ⚡ **没有多余窗口。** 在 Cubase 中，OpenUtau 跳过开始页面，直接打开工程的人声。
 - 🌍 **14 种语言**，插件栏与 OpenUtau 使用同一种语言。
 
+## 音轨效果
+
+- 效果是效果板上的单块效果器：LOW CUT（去除低频嗡声）、EQ、COMPRESSOR、SATURATOR（温暖感）、DE-ESSER（刺耳的“s”“sh”）、DOUBLER（两遍录音感，声音更宽）、DELAY（按歌曲速度的回声）、REVERB。
+- 用脚踏开关打开效果器 — 指示灯亮起。顶部的 POWER 开关整块效果板。
+- IN / OUT — 效果前后的电平，红色表示削波。GAIN RED. 和 GR — 压缩器和齿音消除器此刻把声音压低了多少。
+- 底部的库：现成的设置“Soft vocal”“Bright pop”“Rap”“Backing vocals”，以及您自己的（“保存...”）。
+- 声音总是按此顺序：Low Cut → EQ → Compressor → Saturator → De-esser → Doubler → Delay → Reverb。板上的线缆只是装饰。
+- 在 Cubase 中 OpenUtau 使用自己的灰色主题“Cubase”。更换：工具 → 使用偏好。
+
 ## 暂时还不能做到的
 
 - **在 Cubase 自带的编辑器中写音符**（像 VOCALOID 那样）以及实时双向音符同步。这需要等待 ARA 3——Celemony 一发布就会实现。

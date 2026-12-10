@@ -133,6 +133,15 @@ Most funguje stejně jako u VOCALOIDu.
 - ⚡ **Žádná zbytečná okna.** V Cubase OpenUtau přeskočí úvodní stránku a hned otevře zpěv projektu.
 - 🌍 **14 jazyků** a lišta pluginu mluví stejným jazykem jako OpenUtau.
 
+## Efekty stopy
+
+- Efekty jsou pedály na pedalboardu: LOW CUT (odstraní hučení), EQ, COMPRESSOR, SATURATOR (teplo), DE-ESSER (ostré „s“ a „š“), DOUBLER (dva záznamy, širší hlas), DELAY (ozvěna v tempu písně), REVERB.
+- Pedál se zapíná nožním spínačem — rozsvítí se kontrolka. POWER nahoře zapíná celý pedalboard.
+- IN / OUT — úroveň před a po efektech, červená = přebuzení. GAIN RED. a GR — o kolik kompresor a de-esser právě ztišují hlas.
+- Knihovna dole: hotová nastavení „Soft vocal“, „Bright pop“, „Rap“, „Backing vocals“ a vlastní („Uložit...“).
+- Zvuk jde vždy takto: Low Cut → EQ → Compressor → Saturator → De-esser → Doubler → Delay → Reverb. Kabely na pedalboardu jsou jen ozdoba.
+- V Cubase používá OpenUtau vlastní šedý motiv „Cubase“. Jiný vyberete v Tools → Preferences.
+
 ## Co zatím nejde
 
 - **Psát noty ve vestavěném editoru Cubase** (jako u VOCALOIDu) a živá obousměrná synchronizace not. Čeká se na ARA 3 — jakmile ho Celemony vydá, bude to hotové.

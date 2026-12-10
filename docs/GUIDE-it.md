@@ -133,6 +133,15 @@ Il ponte funziona come con VOCALOID.
 - ⚡ **Niente finestre superflue.** In Cubase OpenUtau salta la pagina iniziale e apre subito la voce del progetto.
 - 🌍 **14 lingue**, e la barra del plugin usa la stessa lingua di OpenUtau.
 
+## Effetti della traccia
+
+- Gli effetti sono pedali su una pedaliera: LOW CUT (toglie il rombo), EQ, COMPRESSOR, SATURATOR (calore), DE-ESSER («s» e «sc» aspre), DOUBLER (due take, voce più ampia), DELAY (eco a tempo con il brano), REVERB.
+- Ogni pedale si accende con il suo footswitch — si illumina il LED. POWER in alto accende tutta la pedaliera.
+- IN / OUT — livello prima e dopo gli effetti, rosso = clipping. GAIN RED. e GR — quanto compressore e de-esser stanno abbassando la voce.
+- Libreria in basso: impostazioni pronte «Soft vocal», «Bright pop», «Rap», «Backing vocals» e le tue («Salva...»).
+- Il suono passa sempre così: Low Cut → EQ → Compressor → Saturator → De-esser → Doubler → Delay → Reverb. I cavi sulla pedaliera sono solo decorativi.
+- In Cubase, OpenUtau usa il suo tema grigio «Cubase». Per sceglierne un altro: Strumenti → Preferenze.
+
 ## Non ancora possibile
 
 - **Scrivere le note nell'editor di Cubase** (come con VOCALOID) e la sincronizzazione bidirezionale dal vivo. Si attende ARA 3: sarà fatto appena Celemony lo pubblicherà.

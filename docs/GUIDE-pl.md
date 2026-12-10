@@ -133,6 +133,15 @@ Most działa tak samo jak w VOCALOID.
 - ⚡ **Bez zbędnych okien.** W Cubase OpenUtau pomija stronę startową i od razu otwiera wokal projektu.
 - 🌍 **14 języków**, a pasek wtyczki mówi tym samym językiem co OpenUtau.
 
+## Efekty ścieżki
+
+- Efekty to efekty podłogowe na pedalboardzie: LOW CUT (usuwa dudnienie), EQ, COMPRESSOR, SATURATOR (ciepło), DE-ESSER (ostre „s” i „sz”), DOUBLER (dwa nagrania, szerszy głos), DELAY (echo w tempie utworu), REVERB.
+- Efekt włącza się przełącznikiem nożnym — zapala się dioda. POWER u góry włącza cały pedalboard.
+- IN / OUT — poziom przed i po efektach, czerwony = przesterowanie. GAIN RED. i GR — o ile kompresor i de-esser właśnie ściszają głos.
+- Biblioteka na dole: gotowe ustawienia „Soft vocal”, „Bright pop”, „Rap”, „Backing vocals” i własne („Zapisz...”).
+- Dźwięk zawsze idzie tak: Low Cut → EQ → Compressor → Saturator → De-esser → Doubler → Delay → Reverb. Kable na pedalboardzie są tylko dla ozdoby.
+- W Cubase OpenUtau ma własny szary motyw „Cubase”. Inny można wybrać: Narzędzia → Ustawienia.
+
 ## Czego jeszcze nie można
 
 - **Pisać nut we wbudowanym edytorze Cubase** (jak w VOCALOID) i synchronizacji na żywo w obie strony. To czeka na ARA 3 — zostanie zrobione, gdy Celemony je wyda.

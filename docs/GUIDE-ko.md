@@ -133,6 +133,15 @@ VOCALOID와 같은 방식으로 동작합니다.
 - ⚡ **불필요한 창 없음.** Cubase 안에서 OpenUtau는 시작 페이지를 건너뛰고 프로젝트 보컬을 바로 엽니다.
 - 🌍 **14개 언어**, 플러그인 바도 OpenUtau와 같은 언어로 표시됩니다.
 
+## 트랙 이펙트
+
+- 이펙트는 보드 위의 페달입니다: LOW CUT(웅웅거림 제거), EQ, COMPRESSOR, SATURATOR(따뜻함), DE-ESSER(거친 "s"와 "sh"), DOUBLER(두 테이크, 더 넓은 목소리), DELAY(곡 템포의 에코), REVERB.
+- 페달은 풋스위치로 켭니다 — LED가 켜집니다. 위쪽 POWER는 보드 전체를 켜고 끕니다.
+- IN / OUT — 이펙트 전후의 레벨, 빨간색은 클리핑. GAIN RED.와 GR — 컴프레서와 디에서가 지금 목소리를 얼마나 줄이고 있는지.
+- 아래 라이브러리: 준비된 설정 "Soft vocal", "Bright pop", "Rap", "Backing vocals"과 내 설정("저장...").
+- 소리는 항상 이 순서로 갑니다: Low Cut → EQ → Compressor → Saturator → De-esser → Doubler → Delay → Reverb. 보드의 케이블은 보기용입니다.
+- Cubase 안의 OpenUtau는 전용 회색 테마 "Cubase"를 씁니다. 바꾸기: 도구 → 환경 설정...
+
 ## 아직 안 되는 것
 
 - **Cubase 자체 편집기에서 음표 쓰기**(VOCALOID처럼)와 실시간 양방향 음표 동기화. ARA 3를 기다리고 있으며, Celemony가 공개하면 바로 구현할 예정입니다.

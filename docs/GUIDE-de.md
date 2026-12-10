@@ -133,6 +133,15 @@ Die Brücke funktioniert genauso wie bei VOCALOID.
 - ⚡ **Keine überflüssigen Fenster.** In Cubase überspringt OpenUtau die Startseite und öffnet direkt den Gesang des Projekts.
 - 🌍 **14 Sprachen**, und die Plug-in-Leiste spricht dieselbe Sprache wie OpenUtau.
 
+## Spur-Effekte
+
+- Die Effekte sind Pedale auf einem Board: LOW CUT (entfernt Brummen), EQ, COMPRESSOR, SATURATOR (Wärme), DE-ESSER (scharfe „s“ und „sch“), DOUBLER (zwei Takes, breitere Stimme), DELAY (Echo im Songtempo), REVERB.
+- Ein Pedal wird mit seinem Fußschalter eingeschaltet — die LED leuchtet. POWER oben schaltet das ganze Board.
+- IN / OUT — Pegel vor und nach den Effekten, Rot heißt Übersteuerung. GAIN RED. und GR — wie stark Kompressor und De-Esser die Stimme gerade absenken.
+- Bibliothek unten: fertige Einstellungen „Soft vocal“, „Bright pop“, „Rap“, „Backing vocals“ und eigene („Speichern...“).
+- Der Klang geht immer: Low Cut → EQ → Compressor → Saturator → De-esser → Doubler → Delay → Reverb. Die Kabel auf dem Board sind nur Optik.
+- In Cubase nutzt OpenUtau ein eigenes graues Design „Cubase“. Ein anderes wählen: Werkzeuge → Einstellungen.
+
 ## Noch nicht möglich
 
 - **Noten im Cubase-eigenen Editor schreiben** (wie bei VOCALOID) und Live-Synchronisierung in beide Richtungen. Das wartet auf ARA 3 – sobald Celemony es veröffentlicht, wird es umgesetzt.
