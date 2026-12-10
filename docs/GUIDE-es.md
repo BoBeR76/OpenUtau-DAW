@@ -135,6 +135,8 @@ Funciona igual que con VOCALOID.
 
 ## Efectos de pista
 
+![Efectos de pista: un pedalboard de 8 efectos](pedalboard.png)
+
 - Los efectos son pedales sobre una pedalera: LOW CUT (quita el retumbe), EQ, COMPRESSOR, SATURATOR (calidez), DE-ESSER («s» y «sh» ásperas), DOUBLER (dos tomas, voz más ancha), DELAY (eco al tempo de la canción), REVERB.
 - Cada pedal se enciende con su pulsador — se ilumina el LED. POWER arriba enciende toda la pedalera.
 - IN / OUT — nivel antes y después de los efectos, rojo = saturación. GAIN RED. y GR — cuánto bajan ahora la voz el compresor y el de-esser.

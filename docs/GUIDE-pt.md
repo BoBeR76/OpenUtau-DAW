@@ -135,6 +135,8 @@ Funciona da mesma forma que no VOCALOID.
 
 ## Efeitos da faixa
 
+![Efeitos de faixa: uma pedaleira de 8 efeitos](pedalboard.png)
+
 - Os efeitos são pedais numa pedaleira: LOW CUT (tira o ronco), EQ, COMPRESSOR, SATURATOR (calor), DE-ESSER (“s” e “x” ásperos), DOUBLER (dois takes, voz mais larga), DELAY (eco no andamento da música), REVERB.
 - Cada pedal liga com seu footswitch — o LED acende. POWER no topo liga a pedaleira inteira.
 - IN / OUT — nível antes e depois dos efeitos, vermelho = clipping. GAIN RED. e GR — quanto o compressor e o de-esser estão abaixando a voz agora.

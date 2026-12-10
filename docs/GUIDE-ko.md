@@ -135,6 +135,8 @@ VOCALOID와 같은 방식으로 동작합니다.
 
 ## 트랙 이펙트
 
+![트랙 이펙트: 8개 이펙트의 페달보드](pedalboard.png)
+
 - 이펙트는 보드 위의 페달입니다: LOW CUT(웅웅거림 제거), EQ, COMPRESSOR, SATURATOR(따뜻함), DE-ESSER(거친 "s"와 "sh"), DOUBLER(두 테이크, 더 넓은 목소리), DELAY(곡 템포의 에코), REVERB.
 - 페달은 풋스위치로 켭니다 — LED가 켜집니다. 위쪽 POWER는 보드 전체를 켜고 끕니다.
 - IN / OUT — 이펙트 전후의 레벨, 빨간색은 클리핑. GAIN RED.와 GR — 컴프레서와 디에서가 지금 목소리를 얼마나 줄이고 있는지.

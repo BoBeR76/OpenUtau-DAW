@@ -32,10 +32,6 @@ OpenUtau DAW is a plug-in for Cubase that opens the [OpenUtau](https://github.co
 - 💾 **Everything is saved with the Cubase project,** plus 10 vocal backups.
 - 🌍 **14 languages:** русский, English, українська, 日本語, español, Deutsch, français, italiano, português, polski, čeština, Türkçe, 简体中文, 한국어.
 
-🎛 **Track effects** — the **fx** button on a track opens a pedalboard: EQ, compressor, reverb, low cut, saturator, de-esser, doubler and delay. Cubase hears them too.
-
-![Track effects: a pedalboard of 8 effects](docs/pedalboard.png)
-
 | | |
 |---|---|
 | ![The plug-in on an Instrument track](docs/cubase-plugin.png) | ![OpenUtau dialogs open over the plug-in](docs/settings-inside.png) |

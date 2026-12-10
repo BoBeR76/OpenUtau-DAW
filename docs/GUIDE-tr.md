@@ -135,6 +135,8 @@ Köprü VOCALOID'dekiyle aynı şekilde çalışır.
 
 ## Parça efektleri
 
+![Parça efektleri: 8 efektli pedalboard](pedalboard.png)
+
 - Efektler bir pedal tahtasındaki pedallardır: LOW CUT (uğultuyu keser), EQ, COMPRESSOR, SATURATOR (sıcaklık), DE-ESSER (sert “s” ve “ş”), DOUBLER (iki kayıt, daha geniş ses), DELAY (şarkının temposunda yankı), REVERB.
 - Pedal kendi ayak düğmesiyle açılır — LED yanar. Üstteki POWER tüm tahtayı açar.
 - IN / OUT — efektlerden önceki ve sonraki seviye, kırmızı = aşırı yükleme. GAIN RED. ve GR — kompresör ve de-esser’ın sesi şu an ne kadar kıstığı.

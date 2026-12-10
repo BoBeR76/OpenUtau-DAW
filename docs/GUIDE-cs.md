@@ -135,6 +135,8 @@ Most funguje stejně jako u VOCALOIDu.
 
 ## Efekty stopy
 
+![Efekty stopy: pedalboard s 8 efekty](pedalboard.png)
+
 - Efekty jsou pedály na pedalboardu: LOW CUT (odstraní hučení), EQ, COMPRESSOR, SATURATOR (teplo), DE-ESSER (ostré „s“ a „š“), DOUBLER (dva záznamy, širší hlas), DELAY (ozvěna v tempu písně), REVERB.
 - Pedál se zapíná nožním spínačem — rozsvítí se kontrolka. POWER nahoře zapíná celý pedalboard.
 - IN / OUT — úroveň před a po efektech, červená = přebuzení. GAIN RED. a GR — o kolik kompresor a de-esser právě ztišují hlas.

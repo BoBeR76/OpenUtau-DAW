@@ -135,6 +135,8 @@ Il ponte funziona come con VOCALOID.
 
 ## Effetti della traccia
 
+![Effetti di traccia: una pedaliera di 8 effetti](pedalboard.png)
+
 - Gli effetti sono pedali su una pedaliera: LOW CUT (toglie il rombo), EQ, COMPRESSOR, SATURATOR (calore), DE-ESSER («s» e «sc» aspre), DOUBLER (due take, voce più ampia), DELAY (eco a tempo con il brano), REVERB.
 - Ogni pedale si accende con il suo footswitch — si illumina il LED. POWER in alto accende tutta la pedaliera.
 - IN / OUT — livello prima e dopo gli effetti, rosso = clipping. GAIN RED. e GR — quanto compressore e de-esser stanno abbassando la voce.

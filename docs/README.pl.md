@@ -32,10 +32,6 @@ OpenUtau DAW to wtyczka do Cubase, która otwiera edytor śpiewu [OpenUtau](http
 - 💾 **Wszystko zapisuje się z projektem Cubase,** plus 10 kopii zapasowych wokalu.
 - 🌍 **14 języków:** русский, English, українська, 日本語, español, Deutsch, français, italiano, português, polski, čeština, Türkçe, 简体中文, 한국어.
 
-🎛 **Efekty ścieżki** — przycisk **fx** przy ścieżce otwiera pedalboard: korektor, kompresor, pogłos, wycięcie basu, saturator, de-esser, dubler i delay. Słychać je też w Cubase.
-
-![Efekty ścieżki: pedalboard z 8 efektami](pedalboard.png)
-
 | | |
 |---|---|
 | ![Wtyczka na ścieżce instrumentu](cubase-plugin.png) | ![Okna OpenUtau otwierają się nad wtyczką](settings-inside.png) |

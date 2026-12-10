@@ -135,6 +135,8 @@ Most działa tak samo jak w VOCALOID.
 
 ## Efekty ścieżki
 
+![Efekty ścieżki: pedalboard z 8 efektami](pedalboard.png)
+
 - Efekty to efekty podłogowe na pedalboardzie: LOW CUT (usuwa dudnienie), EQ, COMPRESSOR, SATURATOR (ciepło), DE-ESSER (ostre „s” i „sz”), DOUBLER (dwa nagrania, szerszy głos), DELAY (echo w tempie utworu), REVERB.
 - Efekt włącza się przełącznikiem nożnym — zapala się dioda. POWER u góry włącza cały pedalboard.
 - IN / OUT — poziom przed i po efektach, czerwony = przesterowanie. GAIN RED. i GR — o ile kompresor i de-esser właśnie ściszają głos.

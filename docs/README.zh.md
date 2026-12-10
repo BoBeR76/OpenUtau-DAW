@@ -32,10 +32,6 @@ OpenUtau DAW 是一款 Cubase 插件，可在插件窗口中直接打开歌声�
 - 💾 **一切都随 Cubase 工程保存，** 另有 10 份人声备份。
 - 🌍 **14 种语言：** русский, English, українська, 日本語, español, Deutsch, français, italiano, português, polski, čeština, Türkçe, 简体中文, 한국어.
 
-🎛 **音轨效果** — 点击音轨上的 **fx** 按钮打开效果器踏板板：均衡器、压缩器、混响、低切、饱和器、去齿音、加倍器和延迟。在 Cubase 中同样能听到。
-
-![音轨效果：8 个效果的效果器踏板板](pedalboard.png)
-
 | | |
 |---|---|
 | ![Instrument 音轨上的插件](cubase-plugin.png) | ![OpenUtau 的窗口在插件之上打开](settings-inside.png) |

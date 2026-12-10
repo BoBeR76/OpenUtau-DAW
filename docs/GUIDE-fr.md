@@ -135,6 +135,8 @@ Le pont fonctionne comme avec VOCALOID.
 
 ## Effets de piste
 
+![Effets de piste : un pedalboard de 8 effets](pedalboard.png)
+
 - Les effets sont des pédales sur un pedalboard : LOW CUT (coupe le grondement), EQ, COMPRESSOR, SATURATOR (chaleur), DE-ESSER (« s » et « ch » agressifs), DOUBLER (deux prises, voix plus large), DELAY (écho au tempo du morceau), REVERB.
 - Une pédale s'allume avec son footswitch — la LED s'éclaire. POWER en haut allume tout le pedalboard.
 - IN / OUT — niveau avant et après les effets, rouge = saturation. GAIN RED. et GR — combien le compresseur et le de-esser baissent la voix en ce moment.

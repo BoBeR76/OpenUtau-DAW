@@ -152,6 +152,8 @@ It works the same way as with VOCALOID.
 
 ## Track effects
 
+![Track effects: a pedalboard of 8 effects](pedalboard.png)
+
 - The effects are pedals on a board: LOW CUT (removes rumble), EQ, COMPRESSOR, SATURATOR (warmth), DE-ESSER (harsh "s" and "sh"), DOUBLER (two takes, a wider voice), DELAY (echo in the song's tempo), REVERB.
 - Switch a pedal with its footswitch — the LED lights up. POWER at the top switches the whole board.
 - IN / OUT — level before and after the effects, red means clipping. GAIN RED. and GR — how much the compressor and the de-esser are turning the voice down right now.

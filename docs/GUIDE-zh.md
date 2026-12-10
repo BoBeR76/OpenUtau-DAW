@@ -135,6 +135,8 @@ OpenUtau DAW 把歌声合成编辑器 OpenUtau 直接嵌入 Cubase 的插件窗�
 
 ## 音轨效果
 
+![音轨效果：8 个效果的效果器踏板板](pedalboard.png)
+
 - 效果是效果板上的单块效果器：LOW CUT（去除低频嗡声）、EQ、COMPRESSOR、SATURATOR（温暖感）、DE-ESSER（刺耳的“s”“sh”）、DOUBLER（两遍录音感，声音更宽）、DELAY（按歌曲速度的回声）、REVERB。
 - 用脚踏开关打开效果器 — 指示灯亮起。顶部的 POWER 开关整块效果板。
 - IN / OUT — 效果前后的电平，红色表示削波。GAIN RED. 和 GR — 压缩器和齿音消除器此刻把声音压低了多少。
